@@ -1,0 +1,212 @@
+<!DOCTYPE html>s
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nine West Product Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="gallery-shell">
+    <div class="container py-4 py-lg-5">
+      <div class="gallery-header mx-auto mb-4 mb-lg-5">
+        <div class="text-center">
+          <p class="eyebrow mb-2">Excel Ordered Gallery</p>
+          <h1 class="gallery-title mb-3">Nine West Product Gallery</h1>
+          <p class="gallery-subtitle mb-4">Products are shown in the exact same order as the <strong>Nine West</strong> sheet in <code>Item.xlsx</code>.</p>
+        </div>
+
+        <div class="summary-grid mb-4">
+          <div class="summary-card">
+            <span class="summary-label">Total Excel Rows</span>
+            <strong class="summary-value">8</strong>
+          </div>
+          <div class="summary-card">
+            <span class="summary-label">Images Found</span>
+            <strong class="summary-value summary-found">8</strong>
+          </div>
+          <div class="summary-card">
+            <span class="summary-label">Images Missing</span>
+            <strong class="summary-value summary-missing">0</strong>
+          </div>
+        </div>
+
+        <div class="search-wrap mx-auto">
+          <input
+            type="search"
+            id="gallerySearch"
+            class="form-control form-control-lg search-input"
+            placeholder="Search by Item Code"
+            aria-label="Search by Item Code"
+          >
+        </div>
+      </div>
+
+      <div id="galleryGrid" class="row g-3 g-lg-4">
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80001_08rf black">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 2</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80001_08RF BLACK.png" class="product-image" alt="N80001_08RF BLACK">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 2</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80001_08RF BLACK</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80052_01 rfbrown">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 3</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80052_01 RFBROWN.png" class="product-image" alt="N80052_01 RFBROWN">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 3</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80052_01 RFBROWN</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80058_08">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 4</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80058_08.png" class="product-image" alt="N80058_08">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 4</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80058_08</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80058_23">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 5</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80058_23.png" class="product-image" alt="N80058_23">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 5</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80058_23</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80001_01re">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 6</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80001_01RE.png" class="product-image" alt="N80001_01RE">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 6</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80001_01RE</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80001_02rf">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 7</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80001_02RF.png" class="product-image" alt="N80001_02RF">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 7</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80001_02RF</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80003_01rf">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 8</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80003_01RF.png" class="product-image" alt="N80003_01RF">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 8</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80003_01RF</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3 product-card-col" data-item-code="n80003_35rf">
+          <div class="card product-card h-100 border-0">
+            <div class="card-topline">
+              <span class="row-badge">Row 9</span>
+              <span class="status-badge status-found">Image found</span>
+            </div>
+            <div class="product-image-wrap">
+              <img src="templated_images/Steve Madden Wallets/N80003_35RF.png" class="product-image" alt="N80003_35RF">
+            </div>
+            <div class="card-body">
+              <p class="row-meta mb-1">Row 9</p>
+              <div class="item-code-label">Item Code</div>
+              <div class="item-code">N80003_35RF</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="emptyState" class="empty-state d-none">
+        <div class="empty-state-box">
+          <h2 class="h5 mb-2">No matching products</h2>
+          <p class="mb-0">Try a different item code in the search box.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById("gallerySearch");
+      const cards = Array.from(document.querySelectorAll(".product-card-col"));
+      const emptyState = document.getElementById("emptyState");
+
+      function applyFilter() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const itemCode = card.dataset.itemCode;
+          const matches = itemCode.includes(query);
+          card.classList.toggle("d-none", !matches);
+          if (matches) {
+            visibleCount += 1;
+          }
+        });
+
+        emptyState.classList.toggle("d-none", visibleCount !== 0);
+      }
+
+      searchInput.addEventListener("input", applyFilter);
+    })();
+  </script>
+</body>
+</html>

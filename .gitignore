@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS files
+.DS_Store
+
+# Generated image assets
+downloaded_images/
+original_images/
+processed_images/
+styled_images/
+templated_images/
+templated_images.rar
+
+# Generated reports
+*.csv
+
+# Visual Studio Code settings
+.vscode/
